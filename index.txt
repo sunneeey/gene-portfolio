@@ -1,0 +1,197 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene Mae Medrano | Portfolio</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f5f7fa;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header {
+        background: linear-gradient(135deg, #7B1E3A, #A63D5C);
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .profile-pic {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 5px solid white;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1000px;
+        margin: auto;
+        padding: 40px 0;
+    }
+
+    section {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+        color: #7B1E3A;
+        margin-bottom: 15px;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+
+    .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .tag {
+        background: #7B1E3A;
+        color: white;
+        padding: 8px 12px;
+        border-radius: 20px;
+        font-size: 14px;
+    }
+
+    .contact a {
+        color: #7B1E3A;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #222;
+        color: white;
+    }
+
+    @media(max-width: 768px){
+        header {
+            padding: 40px 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <img src="meeee.jpg" alt="Gene Mae Medrano" class="profile-pic">
+    <h1>Gene Mae Medrano</h1>
+    <h3>Customer Support & Operations Specialist</h3>
+    <p>Technical Support Representative | Virtual Assistant</p>
+</header>
+
+<div class="container">
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        Customer Support and Operations professional with experience in
+        technical support, back-office operations, chargeback management,
+        account optimization, and multi-channel customer service.
+        Skilled in problem-solving, customer engagement, and process
+        improvement while maintaining high standards of accuracy and service.
+        Adept at using productivity tools and collaborating across teams to
+        deliver efficient and customer-focused solutions.
+    </p>
+</section>
+
+<section>
+    <h2>Core Skills</h2>
+    <div class="skills">
+        <span class="tag">Conflict Resolution</span>
+        <span class="tag">Verbal & Written Communication</span>
+        <span class="tag">Time Management</span>
+        <span class="tag">Active Listening</span>
+        <span class="tag">Cross-Team Collaboration</span>
+        <span class="tag">Basic Troubleshooting</span>
+        <span class="tag">Data Entry Accuracy</span>
+        <span class="tag">Process Optimization</span>
+        <span class="tag">Pattern Recognition</span>
+        <span class="tag">Chargeback Management</span>
+        <span class="tag">Case Management</span>
+        <span class="tag">Listing Optimization</span>
+        <span class="tag">Account Optimization</span>
+        <span class="tag">Chat Support</span>
+        <span class="tag">Phone Support</span>
+        <span class="tag">Email Support</span>
+    </div>
+</section>
+
+<section>
+    <h2>Tools & Software</h2>
+    <ul>
+        <li>Google Workspace</li>
+        <li>Microsoft Office Suite</li>
+        <li>Microsoft Outlook</li>
+        <li>CRM & Account Management Tools</li>
+        <li>Internal Support Platforms</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Professional Experience</h2>
+
+    <h3>Customer Support & Technical Operations</h3>
+    <ul>
+        <li>Provided multi-channel customer support through chat, phone, and email.</li>
+        <li>Resolved technical and account-related concerns efficiently.</li>
+        <li>Managed chargebacks and customer cases while ensuring compliance.</li>
+        <li>Performed back-office tasks, data entry, and account maintenance.</li>
+        <li>Optimized listings and accounts to improve operational performance.</li>
+        <li>Collaborated with internal teams to streamline processes and improve customer experience.</li>
+    </ul>
+
+    <br>
+
+    <p><strong>Reason for Career Transitions:</strong> Pursued career growth opportunities and professional development. Previous health concerns have been fully resolved.</p>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:genemedrano500@gmail.com">genemedrano500@gmail.com</a></p>
+    <p>Phone: +63 922 508 6938</p>
+    <p>OnlineJobs.ph:
+        <a href="https://www.onlinejobs.ph/jobseekers/info/5077091" target="_blank">
+            View Profile
+        </a>
+    </p>
+    <p>Resume:
+        <a href="https://docs.google.com/document/d/1NzVsvcHnHNWAeIMkL_QMC6oq_Yt5Xx3jdCJ_lALthxY/edit?usp=sharing" target="_blank">
+            View Resume
+        </a>
+    </p>
+</section>
+
+</div>
+
+<footer>
+    © 2026 Gene Mae Medrano | Portfolio Website
+</footer>
+
+</body>
+</html>
+```
